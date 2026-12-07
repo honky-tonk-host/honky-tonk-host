@@ -24,4 +24,4 @@ Before IT, I worked for years in hospitality, gardening and customer service, an
 
 ## Contact
 
-📍 Barcelona
+📍 Barcelona · 💼 [LinkedIn](https://www.linkedin.com/in/thomas-frederick-savage-211b4a49/)
