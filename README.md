@@ -1,0 +1,27 @@
+# Hi, I'm Thomas Savage 👋
+
+ASIX student (Network Systems Administration) at La Salle Gràcia, Barcelona, training to become a **systems administrator**. I'm looking for a work placement in systems administration, ideally in a **data centre**.
+
+Before IT, I worked for years in hospitality, gardening and customer service, and I'm a professional musician with my own recording studio. Those jobs taught me that doing the technical part well isn't enough: punctuality, professionalism and presentation count too. Before changing anything, I make a backup and review the steps calmly.
+
+## Projects
+
+| Project | What it shows |
+|---|---|
+| [**Network infrastructure: DHCP and DNS**](https://github.com/honky-tonk-host/network-infrastructure-dhcp-dns) | The same network built on Ubuntu Server and Windows Server: DHCP with relay for 3 networks, routers with NAT, and master/slave DNS for 2 domains. |
+| [**Network cloning with Clonezilla**](https://github.com/honky-tonk-host/clonezilla-pxe-multicast) | An Ubuntu server image deployed to several machines at once over the network with PXE boot and multicast. |
+| [**Hospital emergency triage in Bash**](https://github.com/honky-tonk-host/bash-hospital-triage) | Bash scripts that sort a waiting list by priority rules and switch on an automatic emergency mode. |
+| [**Christmas letters with an LED matrix**](https://github.com/honky-tonk-host/php-christmas-led-letters) | A PHP + MySQL web app with prepared statements that sends drawings as JSON to an ESP32 LED matrix. |
+| [**The Hag: themed website**](https://github.com/honky-tonk-host/The-Hag-Web) | A 4-page HTML and CSS website, from a first version to an improved redesign. |
+
+## Skills
+
+**Systems and networks:** Linux (command line and Bash) · Windows Server · DNS (BIND9) · DHCP · NAT and routing · VLSM subnetting · VirtualBox · Clonezilla and PXE
+
+**Databases and development:** MySQL · PHP · HTML and CSS · Git and GitHub
+
+**Languages:** English (native) · Spanish (advanced) · Catalan (A2)
+
+## Contact
+
+📍 Barcelona
