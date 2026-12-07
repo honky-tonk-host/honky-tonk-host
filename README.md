@@ -2,7 +2,7 @@
 
 ASIX student (Network Systems Administration) at La Salle Gràcia, Barcelona, training to become a **systems administrator**. I'm looking for a work placement in systems administration, ideally in a **data centre**.
 
-Before IT, I worked for years in hospitality, gardening and customer service, and I'm a professional musician with my own recording studio. Those jobs taught me that doing the technical part well isn't enough: punctuality, professionalism and presentation count too. Before changing anything, I make a backup and review the steps calmly.
+Before IT, I worked for years in hospitality, gardening and customer service, and I'm a professional musician with my own recording studio. Those jobs taught me that doing the technical part well isn't enough: punctuality, professionalism and presentation count too.
 
 ## Projects
 
