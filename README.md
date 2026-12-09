@@ -1,6 +1,6 @@
 # Hi, I'm Thomas Savage 👋
 
-ASIX student (Network Systems Administration) at La Salle Gràcia, Barcelona, training to become a **systems administrator**. I'm looking for a work placement in systems administration at a **company that works with data centres**.
+ASIX student (Network Systems Administration) at La Salle Gràcia, Barcelona, training to become a **systems administrator**. I'm looking for a systems administration placement working with **data centre infrastructure**.
 
 Before IT, I worked for years in hospitality, gardening and customer service, and I'm a professional musician with my own recording studio. Those jobs taught me that doing the technical part well isn't enough: punctuality, professionalism and presentation count too.
 
