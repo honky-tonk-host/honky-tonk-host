@@ -9,6 +9,7 @@ Before IT, I worked for years in hospitality, gardening and customer service, an
 | Project | What it shows |
 |---|---|
 | [**Network infrastructure: DHCP and DNS**](https://github.com/honky-tonk-host/network-infrastructure-dhcp-dns) | The same network built on Ubuntu Server and Windows Server: DHCP with relay for 3 networks, routers with NAT, and master/slave DNS for 2 domains. |
+| [**Linux router with static routing**](https://github.com/honky-tonk-host/linux-static-routing) | Three Ubuntu servers in two /30 networks, with one acting as a router (IP forwarding) and static routes in netplan out to the Internet. |
 | [**Network cloning with Clonezilla**](https://github.com/honky-tonk-host/clonezilla-pxe-multicast) | An Ubuntu server image deployed to several machines at once over the network with PXE boot and multicast. |
 | [**Windows 11 deployment and security**](https://github.com/honky-tonk-host/windows11-deployment-security) | A Windows 11 office PC installed with winget and DiskPart, then locked down per user with local Group Policy and NTFS permissions. |
 | [**Hospital emergency triage in Bash**](https://github.com/honky-tonk-host/bash-hospital-triage) | Bash scripts that sort a waiting list by priority rules and switch on an automatic emergency mode. |
